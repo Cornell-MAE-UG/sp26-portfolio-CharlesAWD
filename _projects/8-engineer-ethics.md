@@ -4,7 +4,6 @@ title: The Ethics of the Boeing 737 MAX
 description: Ethics of the Boeing 737 MAX
 technologies: [n/a]
 image: /assets/images/plane.jpg
-wide: true
 ---
 
 # Who Knew, Who Said Something, and Who Listened
