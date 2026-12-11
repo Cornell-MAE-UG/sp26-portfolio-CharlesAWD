@@ -1,13 +1,15 @@
 ---
 layout: project
-title: Engineering Ethics
+title: The Ethics of the Boeing 737 MAX
 description: Ethics of the Boeing 737 MAX
 technologies: [n/a]
 image: /assets/images/plane.jpg
+wide: true
 ---
 
-# Who Knew, Who Said Something, and Who Listened: The Ethics of the Boeing 737 MAX
-Charles Wall-Davis · MAE 4300: Engineers and Society · Cornell University · Fall 2026
+# Who Knew, Who Said Something, and Who Listened
+Charles Wall-Davis · MAE 4300: Engineers and Society
+Cornell University · Fall 2026
 
 On October 29, 2018, the flight control software on Lion Air Flight 610 pushed the nose of the aircraft down 24 times. The pilots countered most of those inputs, but they could not fully counter the last few, and all 189 people on board died (NTSB, 2019, p. 2; DOT OIG, 2020, p. 6). Four months later, Ethiopian Airlines Flight 302 failed in nearly the same way and killed 157 more. The crew on the flight before the Lion Air crash had encountered the same fault and landed safely. Both crashes involved the same system, and both were preventable.
 
